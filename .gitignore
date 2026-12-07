@@ -3,3 +3,7 @@
 __pycache__/
 node_modules/
 .DS_Store
+
+# anotacoes internas (ficam so no computador)
+BRIEFING.md
+README.md
